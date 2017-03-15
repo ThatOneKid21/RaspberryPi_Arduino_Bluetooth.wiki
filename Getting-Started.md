@@ -38,3 +38,5 @@ Pro Tip: A good way to remember the direction current flows through a diode is t
 ## Raspberry Pi Setup
 
 ## Arduino Setup
+
+## Completed Project
