@@ -7,3 +7,4 @@
 * [Common Problems](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/wiki/Troubleshooting#common-problems)
 * [Things I Ran Into](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/wiki/Troubleshooting#problems-i-ran-into)
 ### [Reflection](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/wiki/Reflection)
+### [Resource and Documentation](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/wiki/Resources-and-Documentation)
