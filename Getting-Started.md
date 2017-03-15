@@ -18,4 +18,10 @@
 
 ## Circuit Setup
 
+The first thing we need to do is set up a circuit for the Arduino to run. Starting with an end goal in mind is usually a good idea. This is the simple circuit we are going to build with the end goal of blinking an LED a certain number of times. 
 
+The first step in this process is to seat the Bluetooth module to the board. 
+![](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/blob/master/Step_1.png)
+
+For the Bluetooth module to be able to access the serial terminal, it needs to be connected to the Transmit and Receiving terminals on the Arduino. For the UNO, the default is Digital 0 for Receiving (Rx) and Digital 1 for Transmitting (Tx). 
+Connect the Bluetooth module node marked Rx to the Digital 1 port (Tx) and the node marked Tx to the Digital 0 port (Rx). This gives the Bluetooth module direct access to the serial terminal, enabling it to transmit and receive data. To power up the module, connect the VCC node to the 5V pin on the Arduino and the GND node to any GND pin on the Arduino. 
