@@ -1,4 +1,4 @@
-## What you will need (Bare minimum)
+## What You Need (Bare minimum)
 
 * Arduino Uno (or similar)
     http://www.taydaelectronics.com/arduino-uno-r3-board-mega328.html
