@@ -9,11 +9,13 @@
     https://www.amazon.com/HC-05-Bluetooth-Pass-through-Wireless-Communication/dp/B01G9KSAF6 or 
     http://www.taydaelectronics.com/hc-06-bluetooth-transceiver-module.html 
 * Micro-USB power supply for RPi 
-* Breadboard and jumper wires
+* Breadboard, jumper wires, and LED for testing
 * PC or Mac with Arduino IDE installed
 * Monitor, HDMI cable, Keyboard and Mouse (for RPi)
 * Internet connection on RPi 
 * 45 min - 1 hr spare time
 * This guide
+
+## Circuit Setup
 
 
