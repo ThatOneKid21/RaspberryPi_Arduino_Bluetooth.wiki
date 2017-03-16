@@ -22,6 +22,7 @@
 
 * This guide!
 
+
 ## Circuit Setup
 
 The first thing we need to do is set up a circuit for the Arduino to run. Starting with an end goal in mind is usually a good idea. This is the simple circuit we are going to build with the end goal of blinking an LED a certain number of times. 
