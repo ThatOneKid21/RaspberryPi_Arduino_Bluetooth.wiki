@@ -40,9 +40,24 @@ If everything goes correctly, you should see a small red blinking light on your 
 ![](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/blob/master/LLi9H3.gif)
 
 ## Raspberry Pi Setup
-If you have a Raspberry Pi 3, you are in luck because you will not have to set up a bluetooth adapter, which can be a real pain because not all adapters play nice with RPi. I used my RPi 3 with Raspbian installed and bluetooth was already installed and ready to use. 
+
+If you have a Raspberry Pi 3, you are in luck because you will not have to set up a bluetooth adapter, which can be a real pain because not all adapters play nice with RPi. I used my RPi 3 with Raspbian installed and bluetooth was already installed and ready to use. The first thing that needs to be done is installing Python. Using the terminal:
+`sudo apt-get install python-serial`
+
+Next, download and save the file in this repo entitled [Led_ASMV_Reading.py](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/blob/master/Led_ASMV_Reading.py) in the pi folder (top folder)
+
+To run the code enter the following into the terminal:
+`python Led_ASMV_Reading.py`
+
+The arduino will need to be set up before the code can do anything
 
 ## Arduino Setup
 
+The first and most important step is to make sure that the wiring is correct. This is what tripped me up the most. Make sure the correct wires go to and from the bluetooth module and the LED is not inserted backwards.
 
-## Completed Project
+Next, download the [arduino sketch](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/blob/master/sketch_feb24a/sketch_feb24a.ino) from this repo. Make sure it is in an appropriately titled folder, else it may have problems running. 
+
+### When uploading the sketch, unplug the Rx and Tx wires from the bluetooth module before uploading the sketch
+Not doing so will cause the upload to fail.
+
+## Completed Project 
