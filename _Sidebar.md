@@ -1,3 +1,4 @@
+### [Home](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/wiki)
 ### [Getting Started](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/wiki/Getting-Started)
 * [Circuit Setup](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/wiki/Getting-Started#circuit-setup)
 * [Raspberry Pi Setup](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/wiki/Getting-Started#raspberry-pi-setup)
