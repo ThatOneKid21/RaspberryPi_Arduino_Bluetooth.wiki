@@ -43,11 +43,13 @@ If everything goes correctly, you should see a small red blinking light on your 
 ## Raspberry Pi Setup
 
 If you have a Raspberry Pi 3, you are in luck because you will not have to set up a bluetooth adapter, which can be a real pain because not all adapters play nice with RPi. I used my RPi 3 with Raspbian installed and bluetooth was already installed and ready to use. The first thing that needs to be done is installing Python. Using the terminal:
+
 `sudo apt-get install python-serial`
 
 Next, download and save the file in this repo entitled [Led_ASMV_Reading.py](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/blob/master/Led_ASMV_Reading.py) in the pi folder (top folder)
 
 To run the code enter the following into the terminal:
+
 `python Led_ASMV_Reading.py`
 
 The arduino will need to be set up before the code can do anything
