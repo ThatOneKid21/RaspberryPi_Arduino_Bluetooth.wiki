@@ -6,7 +6,7 @@
 
 * [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) installed on a micro SD card (8gb or more)
 
-* [HC 05](https://www.amazon.com/HC-05-Bluetooth-Pass-through-Wireless-Communication/dp/B01G9KSAF6) or [HC 06](http://www.taydaelectronics.com/hc-06-bluetooth-transceiver-module.html ) Bluetooth Module(http://www.taydaelectronics.com/hc-06-bluetooth-transceiver-module.html )
+* [HC 05](https://www.amazon.com/HC-05-Bluetooth-Pass-through-Wireless-Communication/dp/B01G9KSAF6) or [HC 06](http://www.taydaelectronics.com/hc-06-bluetooth-transceiver-module.html ) Bluetooth Module
 
 * Micro-USB power supply for RPi 
 
