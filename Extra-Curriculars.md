@@ -14,3 +14,6 @@ This is a schematic of the kind of multivibrator I created, where square waves c
 * 2 x 100kΩ Resistors
 * 2 x 2N3904 BJTs (borrowed from Miami University)
 * 5V DC Source
+
+### Project Useage
+I used this multivibrator to show that each system could send and receive data. The python script I wrote has two functions: Blink an LED a given amount of times, and returning which light of the multivibrator is on. The LEDs are almost for show, to demonstrate to immediate onlookers what is going on, while also providing me a way of checking the functionality of the circuit without a DMM (Digital Multimeter). Each of these functions is coded in each of the systems, the python providing a familiar user interface and network functionality, while the arduino measures and returns values. This symbiotic relationship between each of the code structures allows the system to work. 
