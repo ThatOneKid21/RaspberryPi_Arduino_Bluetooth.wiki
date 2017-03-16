@@ -2,6 +2,8 @@ This is a simple but thorough guide to setting up a serial connection between a 
 
 ## Background
 
+![](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/blob/master/File_000.jpeg)
+
 The main piece of hardwear that I am interfacing with is the HC 05 
 
 ## Purpose and Goal
