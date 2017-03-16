@@ -51,6 +51,8 @@ To run the code enter the following into the terminal:
 
 The arduino will need to be set up before the code can do anything
 
+While you are at it, go ahead and pair the HC 05 module with the Pi by clicking on the bluetooth icon in the top right corner and clicking on pair. 
+
 ## Arduino Setup
 
 The first and most important step is to make sure that the wiring is correct. This is what tripped me up the most. Make sure the correct wires go to and from the bluetooth module and the LED is not inserted backwards.
@@ -60,4 +62,4 @@ Next, download the [arduino sketch](https://github.com/ThatOneKid21/RaspberryPi_
 ### When uploading the sketch, unplug the Rx and Tx wires from the bluetooth module before uploading the sketch
 Not doing so will cause the upload to fail.
 
-## Completed Project 
+Upload the sketch, run the python code and you should be blinking lights to your heart's content!
