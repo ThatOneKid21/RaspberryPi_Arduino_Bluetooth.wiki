@@ -36,6 +36,7 @@ Next we will wire an LED to blink via a digital output pin. Connect a wire from 
 Pro Tip: A good way to remember the direction current flows through a diode is to remember that Ana chases Cats. Like Ana, the current runs toward her Cat. Ana chases Cats :P 
 
 If everything goes correctly, you should see a small red blinking light on your module once you connect the 5V pin. This means the device is on but not currently connected to anything. When the device is paired and connected, the light flashes intermittantly about once every 8-10 seconds, but right now it should look like this, if not, the module may be defective or power might not be reaching the device. 
+
 ![](https://github.com/ThatOneKid21/RaspberryPi_Arduino_Bluetooth/blob/master/LLi9H3.gif)
 
 ## Raspberry Pi Setup
